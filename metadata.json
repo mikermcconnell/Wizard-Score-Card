@@ -1,0 +1,5 @@
+{
+  "name": "Wizard Enterprise Scorekeeper",
+  "description": "A professional-grade score tracking application for the card game Wizard, featuring real-time analytics, AI-powered game commentary, and historical data visualization.",
+  "requestFramePermissions": []
+}
